@@ -1,0 +1,50 @@
+export const products = [
+  {
+    id: "1",
+    name: "Modern Sofa",
+    description: "A comfortable modern sofa perfect for your living room.",
+    price: 499.99,
+    original_price: 599.99,
+    category: "furniture",
+    images: ["/assets/sofa1.jpg", "/assets/sofa2.jpg", "/assets/sofa3.jpg"],
+    stock: 10,
+    featured: true,
+    tags: ["sofa", "modern", "living room"],
+    dimensions: "200cm x 90cm x 85cm",
+    material: "Fabric",
+    rating: 4.5,
+    reviews_count: 12
+  },
+  {
+    id: "2",
+    name: "Terracotta Lamp",
+    description: "Handcrafted terracotta lamp for warm ambient lighting.",
+    price: 79.99,
+    original_price: 99.99,
+    category: "lighting",
+    images: ["/assets/lamp1.jpg", "/assets/lamp2.jpg"],
+    stock: 25,
+    featured: false,
+    tags: ["lamp", "lighting", "terracotta"],
+    dimensions: "30cm x 30cm x 50cm",
+    material: "Terracotta",
+    rating: 4.7,
+    reviews_count: 8
+  },
+  {
+    id: "3",
+    name: "Decorative Throw Pillow",
+    description: "Soft decorative throw pillow in a warm sage green.",
+    price: 29.99,
+    original_price: 39.99,
+    category: "textiles",
+    images: ["/assets/pillow1.jpg", "/assets/pillow2.jpg"],
+    stock: 50,
+    featured: true,
+    tags: ["pillow", "textiles", "decor"],
+    dimensions: "45cm x 45cm",
+    material: "Cotton",
+    rating: 4.2,
+    reviews_count: 15
+  }
+];
